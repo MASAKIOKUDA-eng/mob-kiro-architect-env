@@ -1,11 +1,11 @@
 # CloudFront + NLB + ALB + EC2 構成（8つのネットワーク・運用設定ミスを含む）
 # すべて terraform apply は成功するが、実運用で問題が発生するパターン
 terraform {
-  required_version = ">= 1.0"
+  required_version = ">= 1.0, <= 1.17.3"
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = "= 5.100.0"
     }
   }
 }

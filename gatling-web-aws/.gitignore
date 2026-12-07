@@ -3,7 +3,7 @@
 *.tfstate
 *.tfstate.*
 *.tfvars
-.terraform.lock.hcl
+# .terraform.lock.hcl はコミットする（プロバイダのハッシュを固定し、改ざんされた版を検出するため）
 crash.log
 override.tf
 override.tf.json
